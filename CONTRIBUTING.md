@@ -1,20 +1,20 @@
 ## Contributing In General
-Our project gladly welcomes external contributions!  We use [Pull Requests](https://github.com/LinuxForHealth/hl7v2-fhir-converter/pulls).
+Our project gladly welcomes external contributions!  We use [Pull Requests](https://github.com/navapbc/FHIR-Starter/pulls).
 
 A good way to familiarize yourself with the codebase and contribution process is
-to look at the list of [supported messages and segments](README.md) and choose a segment that is not yet done.  You can also look at our [issue tracker](https://github.com/LinuxForHealth/hl7v2-fhir-converter).
+to look at the list of [supported messages and segments](README.md) and choose a segment that is not yet done.  You can also look at our [issue tracker](https://github.com/navapbc/FHIR-Starter).
 Before embarking on a more ambitious contribution, please [get in touch](#communication) with us.
 
 ### Proposing new features
 
-If you would like to implement a new feature, please [raise an issue](https://github.com/LinuxForHealth/hl7v2-fhir-converter/issues)
+If you would like to implement a new feature, please [raise an issue](https://github.com/navapbc/FHIR-Starter/issues)
 before sending a pull request so the feature can be discussed. This is to avoid
 you wasting your valuable time working on a feature that the project developers
 are not interested in accepting into the code base.
 
 ### Fixing bugs 
 
-If you would like to fix a bug, please [raise an issue](https://github.com/LinuxForHealth/hl7v2-fhir-converter/issues) before sending a
+If you would like to fix a bug, please [raise an issue](https://github.com/navapbc/FHIR-Starter/issues) before sending a
 pull request so it can be tracked.
 
 ### Merge approval
@@ -56,7 +56,7 @@ git commit -s
 ```
 
 ## Communication
-To connect with us, please open an [issue](https://github.com/LinuxForHealth/hl7v2-fhir-converter/issues) or contact one of the maintainers via email. 
+To connect with us, please open an [issue](https://github.com/navapbc/FHIR-Starter/issues) or contact one of the maintainers via email. 
 See the [MAINTAINERS.md](MAINTAINERS.md) page.
 
 ## Testing

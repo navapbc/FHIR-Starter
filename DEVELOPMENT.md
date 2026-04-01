@@ -1,4 +1,4 @@
-# LinuxForHealth HL7 to FHIR Converter Development Guide
+# FHIR-Starter Development Guide
 
 This guide outlines the practical steps and broader process used to implement a new HL7 message event to FHIR resource mapping. Resource mapping is declarative and utilizes yaml configuration files.
 
@@ -104,9 +104,11 @@ The test case relies on the default validation provided by the `parse` method. I
 
 ### Review the Official FHIR (HL7 Documentation)
 (See explanation above)
+
 ### Create new FHIR Resource Templates
 
 Review the existing FHIR resource templates in `src/main/resources/hl7/resource` to determine if the use-case requires a new resource template. 
+
 ### Create the HL7 Message Template
 
 Create a new HL7 Message Mapping template in `/src/main/resources/hl7/message` to support the mapping.
@@ -128,7 +130,7 @@ An good example of End-to-end test cases are found in [/src/test/java/io/github/
 
 The learning curve can feel steep for a new developer.  Suggestions for "ramping up":
 
-1.  Download the project
+1. Download the project
 2. Set up your environment for Java development.  We have contributors using VS Code, Eclipse, and IntelliJ.
 3. Run command `gradle clean build`.  This will confirm your libraries are set up correctly and your development environment is working. (Be prepared that testing step has 500+ tests and may take 10 minutes or more to complete.)
 4. Select a unit test and run it.  This will confirm your unit test set up is working.  For example, you could try: [Hl7FinancialInsuranceTest.java](src/test/java/io/github/linuxforhealth/hl7/message/Hl7FinancialInsuranceTest.java)
@@ -140,7 +142,3 @@ The learning curve can feel steep for a new developer.  Suggestions for "ramping
 10. Find the segments created by the message in [src/test/java/io/github/linuxforhealth/hl7/segments](src/test/java/io/github/linuxforhealth/hl7/segments).  For example: Coverage.yml and Organization.yml and RelatedPerson.yml.
 11. Observe how the Segment.Fields, such and IN1.17 map to resources.
 12. Make a small change to one of the tests.  Change the input HL7 and see how the output works.  Repeat.
-
-
-
-

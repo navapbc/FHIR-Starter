@@ -1,6 +1,6 @@
-# LinuxForHealth HL7 to FHIR Converter
+# FHIR-Starter
 
-The LinuxForHealth HL7 to FHIR converter is a Java based library that enables converting [HL7v2](https://www.hl7.org/implement/standards/product_section.cfm?section=13) messages to [FHIR](https://hl7.org/FHIR/) resources in a declarative and configuration based manner.
+The FHIR-Starter HL7v2 to FHIR converter is a Java based library that enables converting [HL7v2](https://www.hl7.org/implement/standards/product_section.cfm?section=13) messages to [FHIR](https://hl7.org/FHIR/) resources in a declarative and configuration based manner. This library was forked from the [LinuxForHealth hl7v2-fhir-converter](https://github.com/LinuxForHealth/hl7v2-fhir-converter).
 
 Message parsing and modeling is supported using the "HAPI" libraries for [HL7](https://hapifhir.github.io/hapi-hl7v2/) and [FHIR](https://hapifhir.io/) respectively.
 
@@ -82,17 +82,17 @@ If you need another message type/event . . .  contributions are welcome! See [CO
 
 ## Development Quickstart
 
-The FHIR Converter has the following dependencies:
+FHIR-Starter has the following dependencies:
 
 * JDK 11 or later (upgraded on 10/28/21, version 1.0.12 and earlier supported Java 8)
 * Gradle 
 
-Note: The FHIR Converter includes a Gradle Wrapper, so a local Gradle install is not required.
+Note: FHIR-Starter includes a Gradle Wrapper, so a local Gradle install is not required.
 
 Clone and build the project:
 ```
-git clone git@github.com:LinuxForHealth/hl7v2-fhir-converter.git
-cd hl7v2-fhir-converter
+git clone git@github.com:navapbc/FHIR-Starter.git
+cd FHIR-Starter
 ./gradlew build
 ```
 
@@ -100,43 +100,16 @@ cd hl7v2-fhir-converter
 
 Tests are run as part of the `./gradlew build` command. For development, the command `./gradlew test` will also run the unit tests.
 Either of these actions will generate two relevant reports:
-- The test summary `hl7v2-fhir-converter/build/reports/tests/test/index.html`
-- The coverage summary `hl7v2-fhir-converter/build/jacocoHtml/index.html`
+- The test summary `FHIR-Starter/build/reports/tests/test/index.html`
+- The coverage summary `FHIR-Starter/build/jacocoHtml/index.html`
 
 ### Local development gradle build switch (localDevEnv)
 
 Before the gradle build step, where the compile happens, the gradle build copies the _src_ directory to the _target_ directoy and sets the gradle build sourcesets to the target directory. Then it strips out all LOGGER.debug statements. This means the compile/build runs off the target directory where the debug statements have been stripped. However if you are running locally you still want the build to run off the _src_ directory or otherwise you must build after each change to get it copied to the _target_ directory. There is a flag in the gradle.properties named _localDevEnv_ which should always be set to false in GIT but a developer can override this flag to true and the local build will keep the sourcesets tied to the _src_ directory.
 
-## Using the Converter in a Java Application
+## Using FHIR-Starter in a Java Application
 
-The HL7 to FHIR converter library is available as a maven dependency. 
-
-Library Coordinates
-```
-groupId = io.github.linuxforhealth
-artifactId = hl7v2-fhir-converter
-version = 1.0.10
-```
-
-Maven dependency
-```
-<dependency>
-  <groupId>io.github.linuxforhealth</groupId>
-  <artifactId>hl7v2-fhir-converter</artifactId>
-  <version>1.0.10</version>
-</dependency>
-```
-
-Gradle dependency:
-```
-    implementation 'io.github.linuxforhealth:hl7v2-fhir-converter:1.0.10'
-```     
-
-Instantiate and execute the converter
-```
-    HL7ToFHIRConverter ftv = new HL7ToFHIRConverter();
-    String output= ftv.convert(hl7message); // generated a FHIR output
-```
+Example usage coming soon.
 
 ## Converter Configuration
 

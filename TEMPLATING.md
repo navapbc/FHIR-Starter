@@ -1,4 +1,4 @@
-# LinuxForHealth HL7 to FHIR Converter Templating Guide
+# FHIR-Starter Templating Guide
 
 ## Overview
 
@@ -39,9 +39,6 @@ resources:
       resourcePath: resource/Patient
       repeats: false
       isReferenced: true
-      additionalSegments:
-
-
     - resourceName: Encounter
       segment: PV1
       resourcePath: resource/Encounter
@@ -56,14 +53,11 @@ resources:
       repeats: true
       isReferenced: true
       additionalSegments:
-
     - resourceName: AllergyIntolerance
       segment: AL1
       resourcePath: resource/AllergyIntolerance
       repeats: true
       additionalSegments:
-
-
 ```
 
 ### Structure of a FHIR resource template
