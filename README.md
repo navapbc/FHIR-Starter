@@ -111,6 +111,18 @@ Before the gradle build step, where the compile happens, the gradle build copies
 
 Example usage coming soon.
 
+Gradle dependency:
+```
+    implementation 'io.github.linuxforhealth:hl7v2-fhir-converter:1.0.10' // todo
+```     
+
+Instantiate and execute the converter
+```
+    HL7ToFHIRConverter ftv = new HL7ToFHIRConverter();
+    String output= ftv.convert(hl7message); // generated a FHIR output
+```
+>>>>>>> Stashed changes
+
 ## Converter Configuration
 
 The converter configuration file, config.properties, supports the following settings

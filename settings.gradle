@@ -4,4 +4,4 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-rootProject.name = 'hl7v2-fhir-converter'
+rootProject.name = 'hl7v2-fhir-converter' // todo

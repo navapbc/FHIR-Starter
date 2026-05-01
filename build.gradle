@@ -14,7 +14,7 @@ plugins {
 }
 
 group = 'io.github.linuxforhealth'
-version = (findProperty('version') == 'unspecified') ? '1.0.1-SNAPSHOT' : version
+version = (findProperty('version') == 'unspecified') ? '1.0.0' : version
 ext.isReleaseVersion = !version.endsWith("SNAPSHOT")
 
 java {
@@ -146,7 +146,7 @@ artifacts {
     archives javadocJar
 }
 
-publishing {
+publishing { // todo
     publications {
         mavenPublication(MavenPublication) {
             from components.java
